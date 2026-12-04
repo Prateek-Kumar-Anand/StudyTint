@@ -1,0 +1,124 @@
+STUDYTINT LICENCE
+Version 1.0
+
+Copyright (c) 2026 [YOUR FULL NAME]. All rights reserved except those
+granted below.
+
+By using, copying, modifying or sharing StudyTint, you agree to this
+Licence. If you do not agree, do not use it.
+
+
+1. DEFINITIONS
+
+"Software" means the StudyTint app, its source code, builds (including
+APK files), documentation and study material owned by the Author.
+"Author" means the copyright holder named above.
+"You" means any person or organisation using the Software.
+"Modified Version" means any version of the Software that has been
+changed, added to, or built into something else by anyone other than
+the Author.
+
+
+2. PERMISSION TO USE
+
+Anyone may use the Software free of charge, for lawful purposes only.
+
+
+3. PERMISSION TO MODIFY AND SHARE
+
+You may copy, modify, build and share the Software, for lawful purposes
+only, if you:
+
+  a) include this Licence and all third-party notices with every copy;
+  b) keep the Author's copyright notice;
+  c) clearly state that a Modified Version has been changed, and by whom;
+  d) do not present a Modified Version as the original, or as made,
+     approved or supported by the Author;
+  e) publish a Modified Version only under a different app name, icon and
+     application ID; and
+  f) sign your builds with your own signing key. You must not use any
+     signing key found in the Author's repository to sign a Modified
+     Version.
+
+
+4. PROHIBITED USE
+
+You must not use, modify or share the Software:
+
+  a) in any way that breaks any applicable law;
+  b) to create or spread malware or other harmful code;
+  c) to access, damage or disrupt any device, system, network or data
+     without permission;
+  d) to collect or misuse another person's data without lawful consent;
+  e) to cheat in an examination or break the rules of an educational
+     institution; or
+  f) to infringe the rights of any other person.
+
+
+5. MODIFIED VERSIONS: NO RESPONSIBILITY OF THE AUTHOR
+
+If you modify the Software, you do so entirely at your own risk. To the
+maximum extent permitted by law, the Author is NOT responsible or liable
+for any Modified Version, or for anything it does or fails to do,
+including:
+
+  - failure, crashes, bugs or incorrect results;
+  - loss, theft or corruption of data;
+  - damage to any device, system or network;
+  - security or privacy problems;
+  - financial, academic or other loss; and
+  - any illegal or harmful act carried out with it.
+
+The person who makes or distributes a Modified Version is solely
+responsible for it. The Author has no duty to fix, update or support it.
+
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. This
+applies to the original version as well as to Modified Versions. Study
+notes, quiz answers and program output may contain errors; check them
+before relying on them.
+
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY
+CLAIM, DAMAGE OR LOSS, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL OR
+CONSEQUENTIAL, ARISING FROM THE SOFTWARE OR ITS USE, EVEN IF TOLD THAT
+SUCH DAMAGE WAS POSSIBLE. This includes code, libraries, scripts and
+databases that you write, import or run inside the Software.
+
+
+8. INDEMNITY
+
+If a claim is made against the Author because of your Modified Version,
+your unlawful use of the Software, or your breach of this Licence, you
+agree to cover the Author's resulting losses and reasonable legal costs.
+
+
+9. THIRD-PARTY SOFTWARE
+
+The Software includes or uses components owned by others. Those
+components remain under their own licences (see THIRD_PARTY_NOTICES.md),
+and nothing in this Licence limits the rights those licences give you.
+
+
+10. TERMINATION
+
+Your rights under this Licence end automatically if you break any of its
+terms. Sections 5 to 9, 11 and 12 continue to apply.
+
+
+11. GOVERNING LAW
+
+This Licence is governed by the laws of India.
+
+
+12. GENERAL
+
+Nothing in this Licence excludes or limits any liability that cannot
+legally be excluded or limited. If any part of this Licence cannot be
+enforced, the remaining parts stay in effect.
